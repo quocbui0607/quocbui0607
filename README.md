@@ -56,4 +56,3 @@
   </tr>
 </table>
 
-<a href="https://github.com/quocbui0607" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=quocbui0607&langs_count=10&title_color=a1eb34&text_color=a855f7&icon_color=ec4899&bg_color=171717&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
